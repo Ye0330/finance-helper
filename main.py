@@ -3,7 +3,7 @@
 
 ## `main.py` (English comments only + path input + delete feature)
 
-```python
+```
 import os
 import argparse
 from dataclasses import dataclass
